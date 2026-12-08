@@ -8,7 +8,7 @@ services:
       - |
         set -e
         rm -rf /tmp/repo
-        git clone --depth 1 https://github.com/usuario/tu-repositorio.git /tmp/repo
+        git clone --depth 1 https://github.com/Elealve7/repo-practica1.git /tmp/repo
         find /site -mindepth 1 -delete
         cp -r /tmp/repo/src/. /site/
     volumes:
